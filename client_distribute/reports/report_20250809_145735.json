@@ -1,0 +1,56 @@
+{
+  "title": "Comprehensive Business Intelligence Report",
+  "data": {
+    "report_metadata": {
+      "generated_at": "2025-08-09T14:57:35.546187",
+      "generated_by": "Togai ReAct Business Intelligence Agent",
+      "format_version": "1.0",
+      "analysis_count": 4,
+      "report_type": "Comprehensive Business Intelligence Analysis"
+    },
+    "executive_summary": "The executive summary report has been created and saved successfully. You can access it using the following link:\n\n[Download Executive Summary Report](reports/report_20250809_145732.json)\n\nThe report includes:\n1. **Key Business Metrics**: Total revenue, total orders, and average order value.\n2. **Customer Segmentation**: Insights into high, medium, and low-value customers.\n3. **Top Performers**: Details of the top sales representatives.\n4. **Strategic Recommendations**: Suggestions for growth and improvement.\n5. **Priority Actions**: Actions to be taken in the next quarter.\n6. **Risk Assessment**: Potential risks facing the business.\n7. **Opportunities**: Areas for potential growth and expansion.",
+    "detailed_analyses": {
+      "product_performance": {
+        "question": "Find our top 3 products by revenue and calculate their total contribution",
+        "answer": "The total contribution of the top 3 products by revenue is $3,147,156.50."
+      },
+      "customer_segmentation": {
+        "question": "Segment customers by lifetime value and identify the most valuable segment with specific metrics",
+        "answer": "The customer segmentation by lifetime value has identified the following segments:\n\n1. **High Value**: \n   - Count: 4 customers\n   - Threshold: > $500,000\n   - Customers: TechCorp Industries, Global Manufacturing Co, RetailChain Corp, FinanceFirst Bank\n\n2. **Medium Value**: \n   - Count: 3 customers\n   - Threshold: $100,000 - $500,000\n   - Customers: StartupFlow LLC, Healthcare Plus, CloudFirst Consulting\n\n3. **Low Value**: \n   - Count: 3 customers\n   - Threshold: < $100,000\n   - Customers: EduTech Academy, Digital Agency Pro, GreenTech Innovations\n\nThe report has been saved as `report_20250809_145703.json` in the reports directory."
+      },
+      "sales_performance": {
+        "question": "Analyze sales team performance and identify top performers with detailed metrics",
+        "answer": "The analysis of the top-performing sales representatives is as follows:\n\n1. **Amanda Thompson**\n   - Total Revenue: $3104.72\n   - Total Orders: 2\n   - Average Deal Size: $1552.36\n\n2. **Lisa Rodriguez**\n   - Total Revenue: $2069.48\n   - Total Orders: 2\n   - Average Deal Size: $1034.74\n\n3. **Robert Wilson**\n   - Total Revenue: $2054.84\n   - Total Orders: 2\n   - Average Deal Size: $1027.42\n\n4. **Sarah Johnson**\n   - Total Revenue: $2029.87\n   - Total Orders: 2\n   - Average Deal Size: $1014.94\n\n5. **Kevin Park**\n   - Total Revenue: $1349.92\n   - Total Orders: 2\n   - Average Deal Size: $674.96\n\nThese metrics provide a clear view of the performance of the sales team, highlighting the top performers based on their revenue generation and deal sizes."
+      },
+      "executive_summary": {
+        "question": "Executive Summary",
+        "answer": "The executive summary report has been created and saved successfully. You can access it using the following link:\n\n[Download Executive Summary Report](reports/report_20250809_145732.json)\n\nThe report includes:\n1. **Key Business Metrics**: Total revenue, total orders, and average order value.\n2. **Customer Segmentation**: Insights into high, medium, and low-value customers.\n3. **Top Performers**: Details of the top sales representatives.\n4. **Strategic Recommendations**: Suggestions for growth and improvement.\n5. **Priority Actions**: Actions to be taken in the next quarter.\n6. **Risk Assessment**: Potential risks facing the business.\n7. **Opportunities**: Areas for potential growth and expansion."
+      }
+    },
+    "recommendations": {
+      "immediate_actions": [
+        "Focus on high-value customer retention",
+        "Optimize top-performing product lines",
+        "Implement sales team best practices"
+      ],
+      "strategic_initiatives": [
+        "Expand in Technology sector",
+        "Develop customer success programs",
+        "Implement data-driven decision making"
+      ]
+    },
+    "performance_metrics": {
+      "analysis_depth": "Advanced AI-powered insights",
+      "data_sources": [
+        "Products",
+        "Customers",
+        "Sales"
+      ],
+      "tools_used": 5,
+      "confidence_level": "High"
+    }
+  },
+  "generated_at": "2025-08-09T14:57:35.546357",
+  "generated_by": "togai-react-agent",
+  "format_version": "1.0"
+}

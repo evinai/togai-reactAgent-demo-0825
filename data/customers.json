@@ -1,0 +1,322 @@
+[
+  {
+    "id": "CUST-001",
+    "name": "TechCorp Industries",
+    "type": "enterprise",
+    "industry": "Technology",
+    "size": "large",
+    "employees": 5000,
+    "annual_revenue": 500000000,
+    "registration_date": "2021-03-15",
+    "contact": {
+      "email": "procurement@techcorp.com",
+      "phone": "+1-555-0101",
+      "address": {
+        "street": "123 Innovation Drive",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "94102",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Sarah Johnson",
+    "status": "active",
+    "credit_limit": 100000,
+    "payment_terms": "Net 30",
+    "lifetime_value": 750000,
+    "total_orders": 89,
+    "avg_order_value": 8426.97,
+    "last_order_date": "2025-07-28",
+    "preferred_categories": ["Software", "Security", "Infrastructure"],
+    "support_tier": "platinum",
+    "satisfaction_score": 9.2
+  },
+  {
+    "id": "CUST-002",
+    "name": "StartupFlow LLC",
+    "type": "startup",
+    "industry": "FinTech",
+    "size": "small",
+    "employees": 45,
+    "annual_revenue": 2500000,
+    "registration_date": "2023-01-20",
+    "contact": {
+      "email": "tech@startupflow.com",
+      "phone": "+1-555-0202",
+      "address": {
+        "street": "456 Startup Avenue",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78701",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Mike Chen",
+    "status": "active",
+    "credit_limit": 25000,
+    "payment_terms": "Net 15",
+    "lifetime_value": 125000,
+    "total_orders": 23,
+    "avg_order_value": 5434.78,
+    "last_order_date": "2025-08-05",
+    "preferred_categories": ["AI Tools", "Development", "Analytics"],
+    "support_tier": "gold",
+    "satisfaction_score": 8.7
+  },
+  {
+    "id": "CUST-003",
+    "name": "Global Manufacturing Co",
+    "type": "enterprise",
+    "industry": "Manufacturing",
+    "size": "large",
+    "employees": 12000,
+    "annual_revenue": 1200000000,
+    "registration_date": "2020-11-08",
+    "contact": {
+      "email": "it-procurement@globalmanuf.com",
+      "phone": "+1-555-0303",
+      "address": {
+        "street": "789 Industrial Blvd",
+        "city": "Detroit",
+        "state": "MI",
+        "zip": "48201",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Lisa Rodriguez",
+    "status": "active",
+    "credit_limit": 200000,
+    "payment_terms": "Net 45",
+    "lifetime_value": 1250000,
+    "total_orders": 156,
+    "avg_order_value": 8012.82,
+    "last_order_date": "2025-07-30",
+    "preferred_categories": ["Infrastructure", "Security", "Productivity"],
+    "support_tier": "platinum",
+    "satisfaction_score": 8.9
+  },
+  {
+    "id": "CUST-004",
+    "name": "Healthcare Plus",
+    "type": "mid-market",
+    "industry": "Healthcare",
+    "size": "medium",
+    "employees": 850,
+    "annual_revenue": 75000000,
+    "registration_date": "2022-05-12",
+    "contact": {
+      "email": "systems@healthcareplus.org",
+      "phone": "+1-555-0404",
+      "address": {
+        "street": "321 Medical Center Way",
+        "city": "Boston",
+        "state": "MA",
+        "zip": "02115",
+        "country": "USA"
+      }
+    },
+    "account_manager": "David Kim",
+    "status": "active",
+    "credit_limit": 75000,
+    "payment_terms": "Net 30",
+    "lifetime_value": 320000,
+    "total_orders": 47,
+    "avg_order_value": 6808.51,
+    "last_order_date": "2025-08-02",
+    "preferred_categories": ["Security", "Analytics", "Software"],
+    "support_tier": "gold",
+    "satisfaction_score": 9.1
+  },
+  {
+    "id": "CUST-005",
+    "name": "EduTech Academy",
+    "type": "non-profit",
+    "industry": "Education",
+    "size": "medium",
+    "employees": 320,
+    "annual_revenue": 15000000,
+    "registration_date": "2022-09-03",
+    "contact": {
+      "email": "it@edutechacademy.edu",
+      "phone": "+1-555-0505",
+      "address": {
+        "street": "654 Campus Drive",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97201",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Emily Zhang",
+    "status": "active",
+    "credit_limit": 35000,
+    "payment_terms": "Net 60",
+    "lifetime_value": 85000,
+    "total_orders": 19,
+    "avg_order_value": 4473.68,
+    "last_order_date": "2025-07-15",
+    "preferred_categories": ["AI Tools", "Productivity", "Software"],
+    "support_tier": "silver",
+    "satisfaction_score": 8.5
+  },
+  {
+    "id": "CUST-006",
+    "name": "RetailChain Corp",
+    "type": "enterprise",
+    "industry": "Retail",
+    "size": "large",
+    "employees": 25000,
+    "annual_revenue": 2800000000,
+    "registration_date": "2019-07-22",
+    "contact": {
+      "email": "systems@retailchain.com",
+      "phone": "+1-555-0606",
+      "address": {
+        "street": "987 Commerce Street",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60601",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Robert Wilson",
+    "status": "active",
+    "credit_limit": 300000,
+    "payment_terms": "Net 30",
+    "lifetime_value": 1850000,
+    "total_orders": 234,
+    "avg_order_value": 7905.98,
+    "last_order_date": "2025-08-07",
+    "preferred_categories": ["Analytics", "AI Tools", "Infrastructure"],
+    "support_tier": "platinum",
+    "satisfaction_score": 8.8
+  },
+  {
+    "id": "CUST-007",
+    "name": "Digital Agency Pro",
+    "type": "small-business",
+    "industry": "Marketing",
+    "size": "small",
+    "employees": 28,
+    "annual_revenue": 3200000,
+    "registration_date": "2023-04-10",
+    "contact": {
+      "email": "ops@digitalagencypro.com",
+      "phone": "+1-555-0707",
+      "address": {
+        "street": "159 Creative Lane",
+        "city": "Miami",
+        "state": "FL",
+        "zip": "33101",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Jennifer Adams",
+    "status": "active",
+    "credit_limit": 15000,
+    "payment_terms": "Net 15",
+    "lifetime_value": 42000,
+    "total_orders": 12,
+    "avg_order_value": 3500.0,
+    "last_order_date": "2025-07-22",
+    "preferred_categories": ["AI Tools", "Software", "Development"],
+    "support_tier": "silver",
+    "satisfaction_score": 8.3
+  },
+  {
+    "id": "CUST-008",
+    "name": "FinanceFirst Bank",
+    "type": "enterprise",
+    "industry": "Financial Services",
+    "size": "large",
+    "employees": 8500,
+    "annual_revenue": 950000000,
+    "registration_date": "2020-02-18",
+    "contact": {
+      "email": "procurement@financefirst.com",
+      "phone": "+1-555-0808",
+      "address": {
+        "street": "742 Financial Plaza",
+        "city": "New York",
+        "state": "NY",
+        "zip": "10001",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Amanda Thompson",
+    "status": "active",
+    "credit_limit": 250000,
+    "payment_terms": "Net 30",
+    "lifetime_value": 1420000,
+    "total_orders": 178,
+    "avg_order_value": 7977.53,
+    "last_order_date": "2025-08-01",
+    "preferred_categories": ["Security", "Infrastructure", "Analytics"],
+    "support_tier": "platinum",
+    "satisfaction_score": 9.3
+  },
+  {
+    "id": "CUST-009",
+    "name": "CloudFirst Consulting",
+    "type": "mid-market",
+    "industry": "Consulting",
+    "size": "medium",
+    "employees": 180,
+    "annual_revenue": 28000000,
+    "registration_date": "2021-12-05",
+    "contact": {
+      "email": "tools@cloudfirst.com",
+      "phone": "+1-555-0909",
+      "address": {
+        "street": "531 Consultant Circle",
+        "city": "Denver",
+        "state": "CO",
+        "zip": "80202",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Kevin Park",
+    "status": "active",
+    "credit_limit": 50000,
+    "payment_terms": "Net 30",
+    "lifetime_value": 185000,
+    "total_orders": 34,
+    "avg_order_value": 5441.18,
+    "last_order_date": "2025-07-25",
+    "preferred_categories": ["Development", "Infrastructure", "Productivity"],
+    "support_tier": "gold",
+    "satisfaction_score": 8.6
+  },
+  {
+    "id": "CUST-010",
+    "name": "GreenTech Innovations",
+    "type": "startup",
+    "industry": "Clean Technology",
+    "size": "small",
+    "employees": 62,
+    "annual_revenue": 8500000,
+    "registration_date": "2023-06-14",
+    "contact": {
+      "email": "tech@greentech-innov.com",
+      "phone": "+1-555-1010",
+      "address": {
+        "street": "888 Sustainability Ave",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98101",
+        "country": "USA"
+      }
+    },
+    "account_manager": "Rachel Green",
+    "status": "active",
+    "credit_limit": 30000,
+    "payment_terms": "Net 15",
+    "lifetime_value": 67000,
+    "total_orders": 15,
+    "avg_order_value": 4466.67,
+    "last_order_date": "2025-08-03",
+    "preferred_categories": ["Analytics", "AI Tools", "Software"],
+    "support_tier": "silver",
+    "satisfaction_score": 8.9
+  }
+]

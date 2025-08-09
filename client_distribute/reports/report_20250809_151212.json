@@ -1,0 +1,42 @@
+{
+  "title": "Executive Summary Report",
+  "data": {
+    "Key Business Metrics": {
+      "Total Revenue": 14295.26,
+      "Total Orders": 20,
+      "Monthly Revenue": {
+        "July": 9177.83,
+        "August": 5117.43
+      }
+    },
+    "Top Performers": [
+      {
+        "Name": "Amanda Thompson",
+        "Total Revenue": 3104.72
+      },
+      {
+        "Name": "Lisa Rodriguez",
+        "Total Revenue": 2069.48
+      },
+      {
+        "Name": "Robert Wilson",
+        "Total Revenue": 2054.84
+      }
+    ],
+    "Strategic Recommendations": [
+      "Focus on high-value customers",
+      "Enhance marketing efforts towards medium-value segments",
+      "Provide additional training to top performers"
+    ],
+    "Priority Actions": [
+      "Implement targeted marketing campaigns",
+      "Conduct sales training workshop",
+      "Monitor sales trends closely"
+    ],
+    "Risk Assessment": "Declining sales trend indicates potential market challenges",
+    "Opportunities": "Leverage high-value customer relationships"
+  },
+  "generated_at": "2025-08-09T15:12:12.474157",
+  "generated_by": "togai-react-agent",
+  "format_version": "1.0"
+}

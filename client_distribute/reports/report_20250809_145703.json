@@ -1,0 +1,36 @@
+{
+  "title": "Customer Segmentation by Lifetime Value",
+  "data": {
+    "high_value": {
+      "count": 4,
+      "threshold": "> $500,000",
+      "customers": [
+        "TechCorp Industries",
+        "Global Manufacturing Co",
+        "RetailChain Corp",
+        "FinanceFirst Bank"
+      ]
+    },
+    "medium_value": {
+      "count": 3,
+      "threshold": "$100,000 - $500,000",
+      "customers": [
+        "StartupFlow LLC",
+        "Healthcare Plus",
+        "CloudFirst Consulting"
+      ]
+    },
+    "low_value": {
+      "count": 3,
+      "threshold": "< $100,000",
+      "customers": [
+        "EduTech Academy",
+        "Digital Agency Pro",
+        "GreenTech Innovations"
+      ]
+    }
+  },
+  "generated_at": "2025-08-09T14:57:03.460865",
+  "generated_by": "togai-react-agent",
+  "format_version": "1.0"
+}

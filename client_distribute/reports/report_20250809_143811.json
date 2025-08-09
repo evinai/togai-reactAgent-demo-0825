@@ -1,0 +1,11 @@
+{
+  "title": "Customer Segmentation Report",
+  "data": {
+    "high_value": 15,
+    "medium_value": 45,
+    "low_value": 140
+  },
+  "generated_at": "2025-08-09T14:38:11.161979",
+  "generated_by": "togai-react-agent",
+  "format_version": "1.0"
+}

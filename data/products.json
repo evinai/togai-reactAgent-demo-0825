@@ -1,0 +1,262 @@
+[
+  {
+    "id": "PROD-001",
+    "name": "CloudSync Pro",
+    "category": "Software",
+    "subcategory": "Cloud Storage",
+    "price": 29.99,
+    "cost": 8.5,
+    "description": "Professional cloud synchronization software with advanced security features",
+    "features": [
+      "End-to-end encryption",
+      "Real-time sync",
+      "Multi-device support",
+      "Version control",
+      "Team collaboration"
+    ],
+    "launch_date": "2023-03-15",
+    "status": "active",
+    "inventory": 1000,
+    "sales_ytd": 15420,
+    "revenue_ytd": 462030.8,
+    "supplier": "TechSoft Solutions",
+    "ratings": {
+      "average": 4.7,
+      "count": 2834
+    }
+  },
+  {
+    "id": "PROD-002",
+    "name": "DataViz Dashboard",
+    "category": "Software",
+    "subcategory": "Analytics",
+    "price": 199.99,
+    "cost": 45.0,
+    "description": "Advanced data visualization and business intelligence dashboard",
+    "features": [
+      "Real-time analytics",
+      "Custom visualizations",
+      "API integrations",
+      "Automated reporting",
+      "Mobile responsive"
+    ],
+    "launch_date": "2022-11-20",
+    "status": "active",
+    "inventory": 500,
+    "sales_ytd": 3240,
+    "revenue_ytd": 647967.6,
+    "supplier": "DataTech Corp",
+    "ratings": {
+      "average": 4.9,
+      "count": 1456
+    }
+  },
+  {
+    "id": "PROD-003",
+    "name": "SecureAuth Plus",
+    "category": "Security",
+    "subcategory": "Authentication",
+    "price": 89.99,
+    "cost": 22.0,
+    "description": "Multi-factor authentication solution for enterprise security",
+    "features": [
+      "2FA/MFA support",
+      "Biometric authentication",
+      "SSO integration",
+      "Compliance reporting",
+      "Mobile app"
+    ],
+    "launch_date": "2023-01-10",
+    "status": "active",
+    "inventory": 750,
+    "sales_ytd": 8930,
+    "revenue_ytd": 803632.7,
+    "supplier": "SecureTech Industries",
+    "ratings": {
+      "average": 4.6,
+      "count": 1924
+    }
+  },
+  {
+    "id": "PROD-004",
+    "name": "ProjectFlow Manager",
+    "category": "Productivity",
+    "subcategory": "Project Management",
+    "price": 149.99,
+    "cost": 35.0,
+    "description": "Comprehensive project management and team collaboration platform",
+    "features": [
+      "Kanban boards",
+      "Gantt charts",
+      "Time tracking",
+      "Resource management",
+      "Integration APIs"
+    ],
+    "launch_date": "2023-05-02",
+    "status": "active",
+    "inventory": 600,
+    "sales_ytd": 5670,
+    "revenue_ytd": 850203.3,
+    "supplier": "ProductivityTech",
+    "ratings": {
+      "average": 4.8,
+      "count": 987
+    }
+  },
+  {
+    "id": "PROD-005",
+    "name": "AI Content Writer",
+    "category": "AI Tools",
+    "subcategory": "Content Generation",
+    "price": 79.99,
+    "cost": 18.0,
+    "description": "AI-powered content creation tool for marketing and communications",
+    "features": [
+      "Natural language generation",
+      "SEO optimization",
+      "Multiple content types",
+      "Brand voice training",
+      "Plagiarism detection"
+    ],
+    "launch_date": "2023-07-18",
+    "status": "active",
+    "inventory": 1200,
+    "sales_ytd": 12450,
+    "revenue_ytd": 995575.5,
+    "supplier": "AI Innovations Ltd",
+    "ratings": {
+      "average": 4.5,
+      "count": 3245
+    }
+  },
+  {
+    "id": "PROD-006",
+    "name": "CustomerCare Bot",
+    "category": "AI Tools",
+    "subcategory": "Customer Service",
+    "price": 299.99,
+    "cost": 75.0,
+    "description": "Intelligent customer service chatbot with natural language processing",
+    "features": [
+      "Natural language understanding",
+      "Multi-channel support",
+      "Sentiment analysis",
+      "Knowledge base integration",
+      "Analytics dashboard"
+    ],
+    "launch_date": "2022-09-30",
+    "status": "active",
+    "inventory": 300,
+    "sales_ytd": 2180,
+    "revenue_ytd": 653978.2,
+    "supplier": "BotTech Solutions",
+    "ratings": {
+      "average": 4.7,
+      "count": 876
+    }
+  },
+  {
+    "id": "PROD-007",
+    "name": "CloudBackup Enterprise",
+    "category": "Infrastructure",
+    "subcategory": "Backup & Recovery",
+    "price": 399.99,
+    "cost": 95.0,
+    "description": "Enterprise-grade cloud backup and disaster recovery solution",
+    "features": [
+      "Automated backups",
+      "Point-in-time recovery",
+      "Cross-cloud replication",
+      "Compliance monitoring",
+      "24/7 support"
+    ],
+    "launch_date": "2023-02-14",
+    "status": "active",
+    "inventory": 400,
+    "sales_ytd": 1840,
+    "revenue_ytd": 735981.6,
+    "supplier": "CloudTech Enterprises",
+    "ratings": {
+      "average": 4.9,
+      "count": 654
+    }
+  },
+  {
+    "id": "PROD-008",
+    "name": "DevOps Toolkit",
+    "category": "Development",
+    "subcategory": "DevOps",
+    "price": 249.99,
+    "cost": 60.0,
+    "description": "Complete DevOps automation toolkit for CI/CD pipelines",
+    "features": [
+      "Pipeline automation",
+      "Container orchestration",
+      "Monitoring integration",
+      "Security scanning",
+      "Multi-cloud deployment"
+    ],
+    "launch_date": "2023-04-12",
+    "status": "active",
+    "inventory": 350,
+    "sales_ytd": 2940,
+    "revenue_ytd": 734970.6,
+    "supplier": "DevTech Studios",
+    "ratings": {
+      "average": 4.6,
+      "count": 1123
+    }
+  },
+  {
+    "id": "PROD-009",
+    "name": "Mobile App Builder",
+    "category": "Development",
+    "subcategory": "App Development",
+    "price": 179.99,
+    "cost": 42.0,
+    "description": "No-code mobile application development platform",
+    "features": [
+      "Drag-and-drop interface",
+      "Cross-platform deployment",
+      "API integrations",
+      "Push notifications",
+      "App store publishing"
+    ],
+    "launch_date": "2023-06-08",
+    "status": "active",
+    "inventory": 800,
+    "sales_ytd": 7230,
+    "revenue_ytd": 1301377.7,
+    "supplier": "MobileTech Inc",
+    "ratings": {
+      "average": 4.4,
+      "count": 2156
+    }
+  },
+  {
+    "id": "PROD-010",
+    "name": "E-commerce Analytics",
+    "category": "Analytics",
+    "subcategory": "E-commerce",
+    "price": 129.99,
+    "cost": 32.0,
+    "description": "Advanced analytics platform for e-commerce businesses",
+    "features": [
+      "Sales funnel analysis",
+      "Customer segmentation",
+      "Inventory optimization",
+      "Predictive analytics",
+      "ROI tracking"
+    ],
+    "launch_date": "2023-08-05",
+    "status": "active",
+    "inventory": 650,
+    "sales_ytd": 4560,
+    "revenue_ytd": 592743.4,
+    "supplier": "EcommTech Solutions",
+    "ratings": {
+      "average": 4.7,
+      "count": 1034
+    }
+  }
+]

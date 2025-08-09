@@ -1,0 +1,30 @@
+{
+  "title": "Executive Summary Report Q3 2025",
+  "data": {
+    "Key Business Metrics": {
+      "Total Revenue": 14295,
+      "Total Orders": 20,
+      "Monthly Revenue": {
+        "July": 9177.83,
+        "August": 5117.43
+      }
+    },
+    "Strategic Recommendations": [
+      "Focus on high-value customers",
+      "Implement targeted marketing for medium-value customers",
+      "Enhance training for top performers"
+    ],
+    "Priority Actions": [
+      "Develop customer engagement plan",
+      "Conduct sales training workshop",
+      "Analyze revenue drop reasons"
+    ],
+    "Risk Assessment": {
+      "Risks": "Declining revenue trend",
+      "Opportunities": "Leverage high-value customer relationships"
+    }
+  },
+  "generated_at": "2025-08-09T17:54:30.127164",
+  "generated_by": "togai-react-agent",
+  "format_version": "1.0"
+}
